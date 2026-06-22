@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Srinivas 👋
 
-<!--
-**SrinivasWorkspace/SrinivasWorkspace** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔄 **Currently:** IT Support Engineer @ TCS → transitioning into **Data Engineering**
 
-Here are some ideas to get you started:
+🛠️ **Learning / building with:** Python · SQL · AWS · Airflow · PySpark · dbt · Kafka
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📌 **What I'm working on:**
+- Building end-to-end ETL pipelines from scratch
+- Working through a structured 16-week Data Engineering curriculum
+- Documenting projects here as I go — check pinned repos below
+
+📫 **Open to:** Junior / entry-level Data Engineer roles
+
+---
+*Last updated: June 2026*
